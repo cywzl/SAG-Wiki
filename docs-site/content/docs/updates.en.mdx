@@ -7,10 +7,11 @@ description: "Major features and improvements by version."
 
 Major changes by version. See the feature guides for instructions and the [Installation page](/en/docs/installation) for downloads.
 
-<span data-docs-changelog-sha="8f5148082c85a05a806c8a9c20e0814201fc5c0f54a5feada6261cef4d9b5071" aria-hidden="true" />
+<span data-docs-changelog-sha="19b242de0c3608f283c858923bd0518593a4bfdf1932489a36cf8e967d16211e" aria-hidden="true" />
 
 ## 0.4.8
 
+- **Photo format detection** uses the file content, so a `.jpg` that actually contains PNG or HEIC data is still parsed. Photos above 80 megapixels are resized before decoding instead of failing on the pixel limit.
 - **MCP knowledge-base access**: MCP clients receive read-only usage instructions, and `folders` supports `limit` / `offset` pagination so large directories no longer return every subfolder at once.
 - **CHM help files** can be added directly for search and answers, enabled by default with no EPUB conversion or component download. The table of contents becomes the heading structure, CHM files without one follow the home page and its links, and legacy encodings such as GBK and Big5 are supported. Images keep only their alternative text for now.
 - **Windows system OCR fallback** recognizes a few scanned PDF pages when Docling is unavailable: up to 20 pages per document, with pure scans over 8 pages falling back to Docling. It recognizes text only, without rebuilding layout, tables or formulas; install Docling and reindex to upgrade later.

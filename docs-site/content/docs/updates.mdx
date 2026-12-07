@@ -7,10 +7,11 @@ description: "按版本查看主要功能与改进。"
 
 按版本记录主要变化，详细操作见对应功能文档。安装包见[下载安装](/zh/docs/installation)。
 
-<span data-docs-changelog-sha="2b11b38f2d02685b82709a14ff84744007953d38953f2d9cbb18d979659c6b64" aria-hidden="true" />
+<span data-docs-changelog-sha="8985fee5bfc099de5408fb8eb8e769fe736d41b3f144836463c0da822070911a" aria-hidden="true" />
 
 ## 0.4.8
 
+- **照片识别兼容性**：按文件实际内容判断图片格式，`.jpg` 实为 PNG 或 HEIC 的照片也能解析；超过 8000 万像素的照片会在解码前自动缩小，不再因格式或像素上限整张失败。
 - **MCP 知识库接入**：MCP 客户端会收到只读使用说明；`folders` 支持 `limit` / `offset` 分页，大型目录不再一次返回全部子文件夹。
 - **CHM 帮助文档**：`.chm` 文件直接加入即可搜索和问答，默认开启，无需先转换成 EPUB 或下载组件。目录层级保留为文档标题，没有目录的 CHM 按首页和链接顺序整理；支持 GBK、Big5 等旧编码，插图暂只保留替代文字。
 - **Windows 系统 OCR 兜底**：未安装 Docling 时，可对 PDF 中少量扫描页使用 Windows 系统 OCR；单份文档最多 20 页，纯扫描超过 8 页时回退 Docling。只识别文字，不重建版面、表格或公式；安装 Docling 后可手动重新索引升级。
